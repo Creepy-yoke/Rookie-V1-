@@ -94,8 +94,6 @@ STAY TUNED
 
 ## Bill of Materials
 Source: [BOM V1.csv](https://github.com/Creepy-yoke/Rookie-V1-/blob/main/BOM%20V1.csv)
-<br>
-The following table lists the main components used in the Rookie V1 custom Alice keyboard. Prices are estimates in INR and may vary by supplier.
 
 | S.no | Product Name | Specification / Footprint | Quantity | Estimated Cost (INR) | Link |
 |---:|---|---|---:|---:|---|
@@ -119,16 +117,12 @@ The following table lists the main components used in the Rookie V1 custom Alice
 | 18 | MX-compatible keycap set |  fit the exact Alice layout | 1 compatible set | ₹2,750 | [Supplier](https://neomacro.in/products/soulcat-dragon-pattern-keycaps-pre-order) |
 | 19 | USB cable | Type-C | 1 | ₹150 | [Supplier](https://www.amazon.in/dp/B09KH58JZR/ref=sspa_dk_detail_0?aref=5t1nLzLZEZ&sp_csd=d2lkZ2V0TmFtZT1zcF9kZXRhaWw) |
 
+<br>
+The following table lists the main components used in the Rookie V1 custom Alice keyboard. Prices are estimates in INR and may vary by supplier.
+
 
 ### Partial Cost Summary
-
-The currently priced items total approximately **₹2,715.20 before joystick GST**.
-This is not the full keyboard cost. RGB LEDs, remaining electronic parts,
-stabilizers, mounting hardware, PCB fabrication, plate, case, keycaps
-and shipping still need confirmed prices.
-The rotary encoder is not included because it was removed from the design.
-<br>
-
+The priced items total about ₹14,326. This excludes the custom PCB (quote pending), GST on the joystick, and delivery charges on several small parts. I'm working on reducing this to fit the grant, mainly by sourcing the switches and LEDs in the exact quantities I need.
 
 ## License
 This project is licensed under the MIT License - see the [LICENSE](https://github.com/Creepy-yoke/Rookie-V1-/blob/main/LICENSE.md) file for details 
