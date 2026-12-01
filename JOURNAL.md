@@ -341,24 +341,16 @@ So I am here to give you the wonderful news that I have competed our firmware fo
 
 ## Entry 21 - CALCULATION 
  Date: 10/31/2026 <br>
- ***Time worked: 2 hr***
+ ***Time worked: 1 hr 18min***
 
 So, I first made a table and then listed out what components I need for my keyboard and added them to the Excel sheet. I still need to confirm a few things like prices and check before I submit it.
-
+<br>
+Ok, the only thing is paste the links and fill out prices of the product this will take a. Here are the results for this entry: 
 <br>
 
  <img width="1233" height="671" alt="image" src="https://github.com/user-attachments/assets/4befad0b-5cef-4099-a1f8-91f02f32d168" />
 
 <br>
-
-
-Ok, just finished calculating how much this would cost, with the BOM and everything. Everything is good to go; finally completed the whole thing. Here are the results: 
-
-<br>
-
-### Bill of Materials
-<br>
-
 
 ## Bill of Materials
 
@@ -387,22 +379,16 @@ Ok, just finished calculating how much this would cost, with the BOM and everyth
 | 21 | USB cable | Type-C | 1 | ₹0 if already owned | n/a |
 
 
-### THIS IS THE OLD BOM THE UPDATED ONE IS ENTRY 22 IS UPDATED ###
+#### THIS IS THE OLD BOM , THE UPDATED ONE IS ENTRY 22 IS UPDATED ####
 
 <br>
-
-(I was busy with other personal matter forgot to ship it, and just now erased the old BOM to this new one)
-
-
-
-
-[HERE](https://github.com/Creepy-yoke/Rookie-V1-/blob/main/BOM%20V1.csv) is my Kicad BOM.csv
 
 
 ## Entry 22 - CALCULATION of BOM UPDATED
  Date: 11/18/2026 <br>
  ***Time worked: 1hr 30 min***
- Now I think everything is ready to ship, I  have updated my bom with links and its prices on the links also with shipping charges which are not too high almost i think every thing is will be buyed locally. If you are interested in what am i buying click the links and find out.
+Ok, just finished calculating how much this would cost, with the BOM and everything. Everything is good to go; finally completed the whole thing. Here are the results: 
+ Now I think everything is ready to ship, I  have updated my bom with links and its prices on the links also with shipping charges which are not too high almost I think every thing is will be bought locally. If you are interested in what am i buying click the links and find out.
 
 
 | S.no | Product Name | Specification / Footprint | Quantity | Estimated Cost (INR) | Link |
@@ -431,6 +417,62 @@ Ok, just finished calculating how much this would cost, with the BOM and everyth
 The priced items total about ₹14,326. This excludes the custom PCB (quote pending), GST on the joystick, and delivery charges on several small parts. I'm working on reducing this to fit the grant, mainly by sourcing the switches and LEDs in the exact quantities I need.
 
 [HERE](https://github.com/Creepy-yoke/Rookie-V1-/blob/main/BOM%20V1.csv) is my KIcad bom check it out it list out the parts added to make the PCB.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
  
