@@ -220,7 +220,7 @@ I will go with The PLATELESS MOUNT cause I want to see my PCB, I'll add a plate 
  Date: 10/18/2026 <br>
  ***Time worked: 1 hr 17 min***
  
- So, I designed the body and I cant add my PCB .step file cause its make my the software too slow and laggy so I fixed this by importing the PCB into Onshape as one composite part, which made the file much faster. I also added the screw holes and the light bar in front wall of the case and a cutout shape where the Pico pi micro-usb goes.
+ So, I designed the body and I cant add my PCB .step file cause its make my the software too slow and laggy so I fixed this by importing the PCB into Onshape as one composite part, which made the file much faster. I also added the screw holes and the light bar in front wall of the case and a cutout shape where the Pico pi type -C OR micro-USB goes.
 
  
  HERES THE LOOK , still need to do a lot of work tho.
@@ -232,7 +232,7 @@ I will go with The PLATELESS MOUNT cause I want to see my PCB, I'll add a plate 
   Date: 10/24/2026 <br>
  ***Time worked: 1 hr 30 min***
  
-I have finished the case and ready to submit i have added the PCB to the case and the screw holes position was not correct (where the screw goes M3). Also the case looks simple i have the plan to stick stickers that I have, you can customize it by yourself if you like . Also the light bar was out of the positoin too so relocated it and i do not need the cutout for micro-usb so I have removed it.
+I have finished the case and ready to submit i have added the PCB to the case and the screw holes position was not correct (where the screw goes M3). Also the case looks simple i have the plan to stick stickers that I have, you can customize it by yourself if you like . Also the light bar was out of the positoin too so relocated it and i do not need the cutout for type -C OR micro-USB so I have removed it.
 
 <br>
 
