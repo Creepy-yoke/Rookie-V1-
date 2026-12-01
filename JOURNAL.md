@@ -38,7 +38,7 @@ I have finished my RGB light matrix thingyy , and I was having some  ERRORS whil
 <img width="824" height="565" alt="image" src="https://github.com/user-attachments/assets/d199213e-dd65-445d-975f-5bd75159b55b" />
 <img width="623" height="384" alt="image" src="https://github.com/user-attachments/assets/83f04c98-e525-4b72-b055-d60e63be806a" />
 <br>
-  AND TIME TO GET BACK TO KICAD , SEE U 
+  AND TIME TO GET BACK TO KICAD , SEE U LATER
 
 ## Entry 4 — Wiring UP Everything to each other
 Date: 08/02/2026 <br>  
@@ -121,11 +121,15 @@ I connected the LEDs in sequence so that the RGB data signal could travel from o
 
 ### Power and Ground :-
 I paid extra attention to the power connections because the RGB LEDs can draw significantly more current than the other components.
-I also had to think about the different power connections, especially the 5V, 3.3V, and l also kept the size of the power line (5v,3v3) a bit thicker 0.3 or 0.4 cause it prevents the melting of the copper
- If l am right
+<br>
+I also had to think about the different power connections, especially the 5V, 3.3V, and l also kept the size of the power line (5v,3v3) a bit thicker 0.3 or 0.4 cause it prevents the melting of the copper.
+<br>
+ If l am right <br.
 I tried to keep the power routing clean and make sure the traces had suitable paths 
 And for the GND (Ground Plate) l did not connect it manually thanks to an friend l got to know if we add GND plate it will connect all the GND's all by itself, So that saved me some time rather than  doing it manually.
+
 <br>
+
 <img width="1056" height="447" alt="image" src="https://github.com/user-attachments/assets/4c08cdeb-8cc4-4430-9f74-943f243f5e17" />
 
 
@@ -306,7 +310,7 @@ I just need to copy the example format from the GitHub page and paste it into th
 <br>
 
 
-I need to give this file all the specifics of my num pad.
+I need to give this file all the specifics of my alice layout num pad.
 To do this, I first need to give the code the pin numbers for the rows and columns in lines. Next, I need to change the diode orientation, as the code needs to know how everything is set up. I changed it from COL2ROW to ROW2COL.
 Most of the way done now; I just need to add the key map, or what keys should be where. I referenced this web page to find all the key codes I can use. I won’t go over this in detail but take a look and what I used and make any changes you want. <br>
 OK, I WILL BE SEEING U AFTER SOME FINAL TOUCHES TO THE FIRMWARE. PROBABLY I WILL DO IT TOMORROW
