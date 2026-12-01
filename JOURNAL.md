@@ -357,7 +357,7 @@ Ok, just finished calculating how much this would cost, with the BOM and everyth
 <br>
 
 ### Bill of Materials
-
+<br>
 
 | S.no | Product Name | Specification / Footprint | Quantity | Estimated Cost (INR) | Link |
 |---:|---|---|---:|---:|---|
@@ -381,7 +381,8 @@ Ok, just finished calculating how much this would cost, with the BOM and everyth
 | 18 | MX-compatible keycap set |  fit the exact Alice layout | 1 compatible set | ₹2,750 | [Supplier](https://neomacro.in/products/soulcat-dragon-pattern-keycaps-pre-order) |
 | 19 | USB cable | Type-C | 1 | ₹150 | [Supplier](https://www.amazon.in/dp/B09KH58JZR/ref=sspa_dk_detail_0?aref=5t1nLzLZEZ&sp_csd=d2lkZ2V0TmFtZT1zcF9kZXRhaWw) |
 
-THIS BOM IS UPDATED on 14- Oct- 2026
+THIS BOM IS UPDATED <br>
+14-Oct-2026 <br>
 (I was busy with other personal matter forgot to ship it, and just now erased the old BOM to this new one)
 
 ### Partial Cost Summary
