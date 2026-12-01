@@ -386,11 +386,6 @@ Ok, just finished calculating how much this would cost, with the BOM and everyth
 | 20 | MX-compatible keycap set | Must fit the exact Alice layout | 1 compatible set | TBD | Add supplier link |
 | 21 | USB cable | Type-C | 1 | ₹0 if already owned | n/a |
 
-### Partial Cost Summary
-
-The currently priced items total approximately ₹2,715.20 before joystick GST. This is not the full keyboard cost. RGB LEDs, remaining electronic parts, stabilizers, mounting hardware, PCB fabrication, plate, case, keycaps and shipping still need confirmed prices. The rotary encoder is not included because it was removed from the design.
-
-
 
 ### THIS IS THE OLD BOM THE UPDATED ONE IS ENTRY 22 IS UPDATED ###
 
@@ -432,10 +427,10 @@ The currently priced items total approximately ₹2,715.20 before joystick GST. 
 | 18 | MX-compatible keycap set |  fit the exact Alice layout | 1 compatible set | ₹2,750 | [Supplier](https://neomacro.in/products/soulcat-dragon-pattern-keycaps-pre-order) |
 | 19 | USB cable | Type-C | 1 | ₹150 | [Supplier](https://www.amazon.in/dp/B09KH58JZR/ref=sspa_dk_detail_0?aref=5t1nLzLZEZ&sp_csd=d2lkZ2V0TmFtZT1zcF9kZXRhaWw) |
 
+### Partial Cost Summary
+The priced items total about ₹14,326. This excludes the custom PCB (quote pending), GST on the joystick, and delivery charges on several small parts. I'm working on reducing this to fit the grant, mainly by sourcing the switches and LEDs in the exact quantities I need.
 
-
-
-
+[HERE](https://github.com/Creepy-yoke/Rookie-V1-/blob/main/BOM%20V1.csv) is my KIcad bom check it out it list out the parts added to make the PCB.
 
 
  
