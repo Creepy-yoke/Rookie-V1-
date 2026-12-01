@@ -35,11 +35,11 @@ This project is helping me learn more about PCB design, KiCad, and how a keyboar
 
 - 65% Alice layout — split and angled for a more ergonomic typing position.
 - Raspberry Pi Pico (RP2040) 
-- MX-compatible mechanical switches 65 keys [Gateron G Pro 3.0 RGB switches](https://meckeys.com/shop/accessories/keyboard-accessories/key-switches/gateron-g-pro-3-0-switch/).
+- MX-compatible mechanical switches 65 keys 
 - Hot-swappable sockets 
-- Per-key RGB - 65 [SK6812 MINI-E](https://www.amazon.in/100PCS-Similar-WS2812B-Individually-Addressable/dp/B0DMNBBM9V) 
-- [OLED Display](https://amelectronics.in/product/0-91-inch-iic-4-pin-oled-display-module-ssd1306-white/)
-- [Analog joystick](https://www.adafruit.com/product/512)
+- (SK6812 MINI-E) RGB Per-key - 65 
+- OLED Display
+- Analog joystick
 - KMK Keyboard firmware.
 - PCB-mounted stabilizers — for my larger keys.
 - M3 mounting hardware — for mounting the PCB/case.
