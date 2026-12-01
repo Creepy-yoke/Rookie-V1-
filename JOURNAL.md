@@ -359,6 +359,57 @@ Ok, just finished calculating how much this would cost, with the BOM and everyth
 ### Bill of Materials
 <br>
 
+
+## Bill of Materials
+
+| S.no | Product Name | Specification / Footprint | Quantity | Estimated Cost (INR) | Link |
+|---:|---|---|---:|---:|---|
+| 1 | Raspberry Pi Pico (USB-C) | RP2040 development board | 1 | ₹383.50 | Supplier |
+| 2 | Gateron G Pro 3.0 Brown switches | MX-compatible, 5-pin | 70 bought, 66 used | ₹1,330 for 7 packs of 10 | Supplier |
+| 3 | Gateron hot-swap sockets | CPG151101S11 / KS-2P02B01-01-a1; verify footprint | 66 | ₹650 (check this covers 66) | Supplier |
+| 4 | Matrix diodes | 1N4148W-7-F, SOD-123 | 70 bought, 66 used | ₹86.45 | Supplier |
+| 5 | SK6812 MINI-E | Addressable RGB LEDs | 70 bought, 66 used | TBD (earlier estimate ₹559) | Supplier |
+| 6 | OLED display | SSD1306, 0.91-inch, 128x32, I2C | 1 | ₹165.25 | Supplier |
+| 7 | Analog joystick module | X/Y axes with push button | 1 | ₹100 + GST | Supplier |
+| 8 | Ceramic capacitor | 100 nF, 0603 | 9 | TBD | Add supplier link |
+| 9 | Tantalum capacitor | 470 uF, EIA-7343-31 (D case) | 1 | TBD | Add supplier link |
+| 10 | Resistor | 330 ohm, 0603 (RGB data line) | 1 | TBD | Add supplier link |
+| 11 | PCB-mount stabilizer | 2U | 1 | TBD | Add supplier link |
+| 12 | PCB-mount stabilizer | 2.25U | 3 | TBD | Add supplier link |
+| 13 | PCB-mount stabilizer | 2.75U | 2 | TBD | Add supplier link |
+| 14 | Pin header | 1x04, 2.54 mm (OLED) | 1 | TBD | Add supplier link |
+| 15 | Pin header | 1x05, 2.54 mm (joystick) | 1 | TBD | Add supplier link |
+| 16 | Pico header pins | 2x 20-pin, only if the Pico has none | 2 | TBD | Add supplier link |
+| 17 | M3 screws | 6 mounting holes; length from final CAD | 6 | TBD | Add supplier link |
+| 18 | Custom PCB | Two-layer FR-4, Rookie V1 Alice | 1 per keyboard | TBD | Get quote |
+| 19 | Custom keyboard case | Rookie V1 | As per CAD | ₹0 | printed at home |
+| 20 | MX-compatible keycap set | Must fit the exact Alice layout | 1 compatible set | TBD | Add supplier link |
+| 21 | USB cable | Type-C | 1 | ₹0 if already owned | n/a |
+
+### Partial Cost Summary
+
+The currently priced items total approximately ₹2,715.20 before joystick GST. This is not the full keyboard cost. RGB LEDs, remaining electronic parts, stabilizers, mounting hardware, PCB fabrication, plate, case, keycaps and shipping still need confirmed prices. The rotary encoder is not included because it was removed from the design.
+
+
+
+### THIS IS THE OLD BOM THE UPDATED ONE IS ENTRY 22 IS UPDATED ###
+
+<br>
+
+(I was busy with other personal matter forgot to ship it, and just now erased the old BOM to this new one)
+
+
+
+
+[HERE](https://github.com/Creepy-yoke/Rookie-V1-/blob/main/BOM%20V1.csv) is my Kicad BOM.csv
+
+
+## Entry 22 - CALCULATION of BOM UPDATED
+ Date: 11/18/2026 <br>
+ ***Time worked: 1hr 30 min***
+ Now I think everything is ready to ship, I  have updated my bom with links and its prices on the links also with shipping charges which are not too high almost i think every thing is will be buyed locally. If you are interested in what am i buying click the links and find out.
+
+
 | S.no | Product Name | Specification / Footprint | Quantity | Estimated Cost (INR) | Link |
 |---:|---|---|---:|---:|---|
 | 1  | Raspberry Pi Pico (USB-C) | RP2040 development board | 1 | ₹383.50 | [Supplier](https://www.thingbits.in/products/raspberry-pi-pico) |
@@ -380,28 +431,6 @@ Ok, just finished calculating how much this would cost, with the BOM and everyth
 | 17 | Custom keyboard case | Rookie V1 | As per CAD | ₹0 | PRINTED AT HOME |
 | 18 | MX-compatible keycap set |  fit the exact Alice layout | 1 compatible set | ₹2,750 | [Supplier](https://neomacro.in/products/soulcat-dragon-pattern-keycaps-pre-order) |
 | 19 | USB cable | Type-C | 1 | ₹150 | [Supplier](https://www.amazon.in/dp/B09KH58JZR/ref=sspa_dk_detail_0?aref=5t1nLzLZEZ&sp_csd=d2lkZ2V0TmFtZT1zcF9kZXRhaWw) |
-
-THIS BOM IS UPDATED <br>
-14-Oct-2026 <br>
-(I was busy with other personal matter forgot to ship it, and just now erased the old BOM to this new one)
-
-### Partial Cost Summary
-
-The currently priced items total approximately **₹2,715.20 before joystick GST**.
-This is not the full keyboard cost. RGB LEDs, remaining electronic parts,
-stabilizers, mounting hardware, PCB fabrication, plate, case, keycaps
-and shipping still need confirmed prices.
-The rotary encoder is not included because it was removed from the design.
-
-
-
-[HERE](https://github.com/Creepy-yoke/Rookie-V1-/blob/main/BOM%20V1.csv) is my Kicad BOM.csv
-
-
-
-
-
-
 
 
 
