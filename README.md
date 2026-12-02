@@ -115,7 +115,7 @@ Source: [BOM V1.csv](https://github.com/Creepy-yoke/Rookie-V1-/blob/main/BOM%20V
 | 15 | M3 screws | 6 mounting holes; length from final CAD | 6 | ₹20 APPROX | [Supplier](https://onlyscrews.in/products/m3-x-12mm-phillips-countersunk-csk-mild-steel-black-oxide-screw-dia-3mm-length-12mm?currency=INR&country=IN&variant=67547588133177&stkn=6e84ebfba1b8&utm_adgroup=&utm_assetgroup=6756574039&utm_term=&utm_matchtype=&utm_network=x) |
 | 16 | Custom PCB | Two-layer FR-4, Rookie V1 Alice | 1 per keyboard | ₹3983 ($43) | [Get quote](https://cart.jlcpcb.com/quote?stencilLayer=2&stencilWidth=100&stencilLength=100&stencilCounts=5&plateType=1&spm=Jlcpcb.Homepage.1010) |
 | 17 | Custom keyboard case | Rookie V1 | 0 | ₹0 | PRINTED AT HOME |
-| 18 | MX-compatible keycap set |  fit the exact Alice layout | 1 compatible set | ₹2,750 | [Supplier](https://neomacro.in/products/soulcat-dragon-pattern-keycaps-pre-order) |
+| 18 | MX-compatible keycap set |  fit the exact Alice layout | 1 compatible set | ₹0 | 3D printed |
 
 <br>
 The following table lists the main components used in the Rookie V1 custom Alice keyboard. Prices are estimates in INR and may vary by supplier.
