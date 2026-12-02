@@ -99,7 +99,7 @@ Source: [BOM V1.csv](https://github.com/Creepy-yoke/Rookie-V1-/blob/main/BOM%20V
 | S.no | Product Name | Specification / Footprint | Quantity | Estimated Cost (INR) | Link |
 |---:|---|---|---:|---:|---|
 | 1  | Raspberry Pi Pico (USB-C) | RP2040 development board | 1 | ₹383.50 | [Supplier](https://www.thingbits.in/products/raspberry-pi-pico) |
-| 2  | Gateron G Pro 3.0 Brown switches | MX-compatible, 5-pin | 100 bought, 66 used | ₹5,250 for 100pcs  | [Supplier](https://www.amazon.in/Pre-lubed-Switches-Mechanical-Keyboard-Pcs-5pin/dp/B0CKTH36NB) |
+| 2  | Gateron G Pro 3.0 Brown switches | MX-compatible, 5-pin | 100 bought, 66 used | ₹5,250 for 100pcs  | [Supplier](https://www.amazon.in/Zjmehty-Switches-Mechanical-Pre-Lubed-Pin-Enhanced/dp/B0CF8DJLL3/ref=sr_1_3_mod_primary_new?dib=eyJ2IjoiMSJ9.RyXRrO2ZPEn7koTAJgho1Ec1jeBTwz5wjd3nMs-vh8V_iYcoZZ3R5NgCKEn5YB0ohWeKCtRpg82l8jqDbMEMnlZgI7lr6SrVnc5_4fYktgxysH1sPEx6U_fWnk6I3InA85FmyCrfvXDyyZ8ZRITlgyJLoR7Ucp6tzvyir1Dv0iowRJm-CDt6KkiDehC1EJE108WSfc4afk58vNzuEb7BSo2MZ0MdcWAL5r2UQOlgXyo.ZarD6XvvR-f0M40NMDaskZhesE1uApu5713G-JqF-Bw&dib_tag=se&keywords=Gateron%2BG%2BPro%2B3.0%2BBrown%2Bswitches%2Bpack%2Bof%2B70&nsdOptOutParam=true&qid=1796187189&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-3&th=1) |
 | 3  | Gateron hot-swap sockets | CPG151101S11 / KS-2P02B01-01-a1; verify footprint | 106 bought, 66 used | ₹2,260  | [Supplier](https://www.amazon.in/FABLOFT-Connector-Computers-Tablets-Networking/dp/B0GGZWXYKK) |
 | 4  | Matrix diodes | 1N4148W-7-F, SOD-123 | 70 bought, 66 used | ₹86.45 | [Supplier](https://www.ktron.in/product/1n4148w-7-f-fast-switching-diode/) |
 | 5  | SK6812 MINI-E | Addressable RGB LEDs | 100 bought, 66 used | ₹2,021 for 100pcs | [Supplier](https://www.etsy.com/in-en/listing/1564895619/sk6812-mini-e-rgb-led-100pcs-for) |
@@ -116,7 +116,6 @@ Source: [BOM V1.csv](https://github.com/Creepy-yoke/Rookie-V1-/blob/main/BOM%20V
 | 16 | Custom PCB | Two-layer FR-4, Rookie V1 Alice | 1 per keyboard | ₹3983 ($43) | [Get quote](https://cart.jlcpcb.com/quote?stencilLayer=2&stencilWidth=100&stencilLength=100&stencilCounts=5&plateType=1&spm=Jlcpcb.Homepage.1010) |
 | 17 | Custom keyboard case | Rookie V1 | 0 | ₹0 | PRINTED AT HOME |
 | 18 | MX-compatible keycap set |  fit the exact Alice layout | 1 compatible set | ₹2,750 | [Supplier](https://neomacro.in/products/soulcat-dragon-pattern-keycaps-pre-order) |
-| 19 | USB cable | Type-C | 1 | ₹150 | [Supplier](https://www.amazon.in/dp/B09KH58JZR/ref=sspa_dk_detail_0?aref=5t1nLzLZEZ&sp_csd=d2lkZ2V0TmFtZT1zcF9kZXRhaWw) |
 
 <br>
 The following table lists the main components used in the Rookie V1 custom Alice keyboard. Prices are estimates in INR and may vary by supplier.
