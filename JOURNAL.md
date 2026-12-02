@@ -357,7 +357,7 @@ Ok, the only thing is paste the links and fill out prices of the product this wi
 
 <br>
 
-## Bill of Materials
+#### Bill of Materials
 
 | S.no | Product Name | Specification / Footprint | Quantity | Estimated Cost (INR) | Link |
 |---:|---|---|---:|---:|---|
