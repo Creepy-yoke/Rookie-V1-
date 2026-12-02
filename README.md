@@ -112,7 +112,7 @@ Source: [BOM V1.csv](https://github.com/Creepy-yoke/Rookie-V1-/blob/main/BOM%20V
 | 13 |Pin header | 1x05, 2.54 mm (joystick) | 1 | ₹45 (DELIVERY CHARGES ADDED) | [Supplier](https://robu.in/product/a2541wr-5p-9t-cjt-1x5-pin-2-54mm-90-single-row-pin-header-rohs/) |
 | 14 | Pico header pins | 2x 20-pin, only if the Pico has none | 2 | ₹65  (CHARGES ADDED) | [Supplier](https://www.electropi.in/20x2-male-berg-strip-straight-header) |
 | 15 | M3 screws | 6 mounting holes; length from final CAD | 6 | ₹20 APPROX | [Supplier](https://onlyscrews.in/products/m3-x-12mm-phillips-countersunk-csk-mild-steel-black-oxide-screw-dia-3mm-length-12mm?currency=INR&country=IN&variant=67547588133177&stkn=6e84ebfba1b8&utm_adgroup=&utm_assetgroup=6756574039&utm_term=&utm_matchtype=&utm_network=x) |
-| 16 | Custom PCB | Two-layer FR-4, Rookie V1 Alice | 1 per keyboard | $45 APPROX (₹4168) | [Get quote](https://cart.jlcpcb.com/quote?stencilLayer=2&stencilWidth=100&stencilLength=100&stencilCounts=5&plateType=1&spm=Jlcpcb.Homepage.1010) |
+| 16 | Custom PCB | Two-layer FR-4, Rookie V1 Alice | 1 per keyboard | ₹4168 ($45) | [Get quote](https://cart.jlcpcb.com/quote?stencilLayer=2&stencilWidth=100&stencilLength=100&stencilCounts=5&plateType=1&spm=Jlcpcb.Homepage.1010) |
 | 17 | Custom keyboard case | Rookie V1 | 0 | ₹0 | PRINTED AT HOME |
 | 18 | MX-compatible keycap set |  fit the exact Alice layout | 1 compatible set | ₹2,750 | [Supplier](https://neomacro.in/products/soulcat-dragon-pattern-keycaps-pre-order) |
 | 19 | USB cable | Type-C | 1 | ₹150 | [Supplier](https://www.amazon.in/dp/B09KH58JZR/ref=sspa_dk_detail_0?aref=5t1nLzLZEZ&sp_csd=d2lkZ2V0TmFtZT1zcF9kZXRhaWw) |
