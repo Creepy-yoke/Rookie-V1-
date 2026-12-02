@@ -395,7 +395,14 @@ Ok, the only thing is paste the links and fill out prices of the product this wi
  
 Ok, just finished calculating how much this would cost, with the BOM and everything. Everything is good to go; finally completed the whole thing. Here are the results: 
  Now I think everything is ready to ship, I  have updated my bom with links and its prices on the links also with shipping charges which are not too high almost I think every thing is will be bought online from where I live except the PCB will be shipping here to me from [JLCPC](https://cart.jlcpcb.com/quote?stencilLayer=2&stencilWidth=100&stencilLength=100&stencilCounts=5&plateType=1&spm=Jlcpcb.Homepage.1010). If you are interested in what am i buying click the links and find out.
+ 
+ <br>
+ 
+<img width="863" height="410" alt="image" src="https://github.com/user-attachments/assets/13709180-bb53-4860-8970-43e1c8b17c16" />
 
+<br>
+
+<br>
 
 | S.no | Product Name | Specification / Footprint | Quantity | Estimated Cost (INR) | Link |
 |---:|---|---|---:|---:|---|
