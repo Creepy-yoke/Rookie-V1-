@@ -392,6 +392,7 @@ Ok, the only thing is paste the links and fill out prices of the product this wi
 ## Entry 22 - CALCULATION of BOM UPDATED
  Date: 11/18/2026 <br>
  ***Time worked: 1hr 30 min***
+ 
 Ok, just finished calculating how much this would cost, with the BOM and everything. Everything is good to go; finally completed the whole thing. Here are the results: 
  Now I think everything is ready to ship, I  have updated my bom with links and its prices on the links also with shipping charges which are not too high almost I think every thing is will be bought online from where I live except the PCB will be shipping here to me from [JLCPC](https://cart.jlcpcb.com/quote?stencilLayer=2&stencilWidth=100&stencilLength=100&stencilCounts=5&plateType=1&spm=Jlcpcb.Homepage.1010). If you are interested in what am i buying click the links and find out.
 
