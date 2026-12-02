@@ -122,7 +122,7 @@ The following table lists the main components used in the Rookie V1 custom Alice
 
 
 ### Partial Cost Summary
-The priced items total about ₹14,326. This excludes the custom PCB (quote pending), GST on the joystick, and delivery charges on several small parts. I'm working on reducing this to fit the grant, mainly by sourcing the switches and LEDs in the exact quantities I need.
+The priced items total about ₹14,000. This excludes the custom PCB (quote pending), GST on the joystick, and delivery charges on several small parts. I'm working on reducing this to fit the grant, mainly by sourcing the switches and LEDs in the exact quantities I need.
 
 ## License
 This project is licensed under the MIT License - see the [LICENSE](https://github.com/Creepy-yoke/Rookie-V1-/blob/main/LICENSE.md) file for details 
