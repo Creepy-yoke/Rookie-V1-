@@ -427,7 +427,7 @@ Ok, just finished calculating how much this would cost, with the BOM and everyth
 
 
 ### Partial Cost Summary
-The priced items total about ₹13,011. This excludes the custom PCB (quote pending), GST on the joystick, and delivery charges on several small parts. I'm working on reducing this to fit the grant, mainly by sourcing the switches and LEDs in the exact quantities I need.
+The priced items total about ₹13085. This excludes the custom PCB (quote pending), GST on the joystick, and delivery charges on several small parts. I'm working on reducing this to fit the grant, mainly by sourcing the switches and LEDs in the exact quantities I need.
 
 [HERE](https://github.com/Creepy-yoke/Rookie-V1-/blob/main/BOM%20V1.csv) is my KIcad bom check it out it list out the parts added to make the PCB.
 
