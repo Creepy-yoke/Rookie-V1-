@@ -392,7 +392,7 @@ Ok, the only thing is paste the links and fill out prices of the product this wi
  Date: 11/18/2026 <br>
  ***Time worked: 1hr 30 min***
 Ok, just finished calculating how much this would cost, with the BOM and everything. Everything is good to go; finally completed the whole thing. Here are the results: 
- Now I think everything is ready to ship, I  have updated my bom with links and its prices on the links also with shipping charges which are not too high almost I think every thing is will be bought locally. If you are interested in what am i buying click the links and find out.
+ Now I think everything is ready to ship, I  have updated my bom with links and its prices on the links also with shipping charges which are not too high almost I think every thing is will be bought online from where I live except the PCB will be shipping here to me from [JLCPC](https://cart.jlcpcb.com/quote?stencilLayer=2&stencilWidth=100&stencilLength=100&stencilCounts=5&plateType=1&spm=Jlcpcb.Homepage.1010). If you are interested in what am i buying click the links and find out.
 
 
 | S.no | Product Name | Specification / Footprint | Quantity | Estimated Cost (INR) | Link |
@@ -403,17 +403,17 @@ Ok, just finished calculating how much this would cost, with the BOM and everyth
 | 4  | Matrix diodes | 1N4148W-7-F, SOD-123 | 70 bought, 66 used | ₹86.45 | [Supplier](https://www.ktron.in/product/1n4148w-7-f-fast-switching-diode/) |
 | 5  | SK6812 MINI-E | Addressable RGB LEDs | 70 bought, 66 used | ₹2,021 for 100pcs | [Supplier](https://www.etsy.com/in-en/listing/1564895619/sk6812-mini-e-rgb-led-100pcs-for) |
 | 6  | OLED display | SSD1306, 0.91-inch, 128x32, I2C | 1 | ₹230 | [Supplier](https://www.flyrobo.in/0.91-inch-128-32-oled-display-module-with-i2c-iic-serial-interface?tracking=ads&tracking=4a9a9a) |
-| 7  | Analog joystick module | X/Y axes with push button | 1 | ₹175 + GST & DELIVERY CHARGES | [Supplier](https://www.amazon.in/Prakti-Joystick-Module-Breakout-Sensor/dp/B0BTXGX8R9) |
-| 8  | Ceramic capacitor | 100 nF, 0603 | 9 | ₹110 + DELIVERY CHARGES | [Supplier](https://quartzcomponents.com/products/kemet-100nf-50v-0603-smd-pack-x7r-multilayer-ceramic-capacitor-10-tolerence-pack-of-20?variant=45972486193386&country=IN&currency=INR&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AYCX9vIfgTcyrd-II9CyMfqFzd5nxMP6D4AUoj5F9ZjjECFunwRQQPfssjM)|
+| 7  | Analog joystick module | X/Y axes with push button | 1 | ₹200 (GST & DELIVERY CHARGES ADDED) | [Supplier](https://www.amazon.in/Prakti-Joystick-Module-Breakout-Sensor/dp/B0BTXGX8R9) |
+| 8  | Ceramic capacitor | 100 nF, 0603 | 9 | ₹135 (DELIVERY CHARGES ADDED) | [Supplier](https://quartzcomponents.com/products/kemet-100nf-50v-0603-smd-pack-x7r-multilayer-ceramic-capacitor-10-tolerence-pack-of-20?variant=45972486193386&country=IN&currency=INR&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AYCX9vIfgTcyrd-II9CyMfqFzd5nxMP6D4AUoj5F9ZjjECFunwRQQPfssjM)|
 | 9  | Tantalum capacitor | 470 uF, EIA-7343-31 (D case) | 1 | ₹240 | [Supplier](https://www.lioncircuits.com/parts/T495D477K006ATE125) |
-| 10 | Resistor | 330 ohm, 0603 (RGB data line) | 1 | ₹10 APPROX | [Supplier](https://quartzcomponents.com/products/yageo-330-ohm-0603-package-1-10w-smd-resistor-1-tolerance-pack-of-20-pieces?variant=45984537542890&country=IN&currency=INR&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AYCX9vJC7lJcuKMP9mahvHg0lnfc31SXbUJrbfpINtC9SYzPETxp8xx3zEo) |
-| 11 | PCB-mount stabilizer | 2U, 2.25U, 2.75U  | 6 | ₹540 | [Supplier](https://www.genesispc.in/products/durock-plate-mount-stabilizers-6-25u-4x2u-black?variant=43389442293813) |
-| 12 |Pin header | 1x04, 2.54 mm (OLED) | 1 | ₹30 + CHARGES | [Supplier](https://www.digikey.in/en/products/detail/w-rth-elektronik/61300411121/4846827?gclsrc=aw.ds&gad_source=1&gad_campaignid=23291937036&gbraid=0AAAAADrbLliIKDD3judFXeSwHiSCe5YKZ&gclid=Cj0KCQiA2frXBhC_ARIsAPTFcdMQ4Kjc29z9y8HaujkPr1E9KDwt0FmG2u3ggHy4rKL1xhABJRWNmgkaAjFXEALw_wcB) |
-| 13 |Pin header | 1x05, 2.54 mm (joystick) | 1 | ₹30 + DELIVERY CHARGES | [Supplier](https://robu.in/product/a2541wr-5p-9t-cjt-1x5-pin-2-54mm-90-single-row-pin-header-rohs/) |
-| 14 | Pico header pins | 2x 20-pin, only if the Pico has none | 2 | ₹50 + CHARGES | [Supplier](https://www.electropi.in/20x2-male-berg-strip-straight-header) |
-| 15 | M3 screws | 6 mounting holes; length from final CAD | 6 | ₹10 | [Supplier](https://onlyscrews.in/products/m3-x-12mm-phillips-countersunk-csk-mild-steel-black-oxide-screw-dia-3mm-length-12mm?currency=INR&country=IN&variant=67547588133177&stkn=6e84ebfba1b8&utm_adgroup=&utm_assetgroup=6756574039&utm_term=&utm_matchtype=&utm_network=x) |
-| 16 | Custom PCB | Two-layer FR-4, Rookie V1 Alice | 1 per keyboard | TBD | [Get quote](https://www.lioncircuits.com/) |
-| 17 | Custom keyboard case | Rookie V1 | As per CAD | ₹0 | PRINTED AT HOME |
+| 10 | Resistor | 330 ohm, 0603 (RGB data line) | 1 | ₹20 APPROX | [Supplier](https://quartzcomponents.com/products/yageo-330-ohm-0603-package-1-10w-smd-resistor-1-tolerance-pack-of-20-pieces?variant=45984537542890&country=IN&currency=INR&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AYCX9vJC7lJcuKMP9mahvHg0lnfc31SXbUJrbfpINtC9SYzPETxp8xx3zEo) |
+| 11 | PCB-mount stabilizer | 2U, 2.25U, 2.75U  | 6 | ₹500 | [Supplier](https://www.genesispc.in/products/durock-plate-mount-stabilizers-6-25u-4x2u-black?variant=43389442293813) |
+| 12 |Pin header | 1x04, 2.54 mm (OLED) | 1 | ₹45 (CHARGES ADDED)| [Supplier](https://www.digikey.in/en/products/detail/w-rth-elektronik/61300411121/4846827?gclsrc=aw.ds&gad_source=1&gad_campaignid=23291937036&gbraid=0AAAAADrbLliIKDD3judFXeSwHiSCe5YKZ&gclid=Cj0KCQiA2frXBhC_ARIsAPTFcdMQ4Kjc29z9y8HaujkPr1E9KDwt0FmG2u3ggHy4rKL1xhABJRWNmgkaAjFXEALw_wcB) |
+| 13 |Pin header | 1x05, 2.54 mm (joystick) | 1 | ₹45 (DELIVERY CHARGES ADDED) | [Supplier](https://robu.in/product/a2541wr-5p-9t-cjt-1x5-pin-2-54mm-90-single-row-pin-header-rohs/) |
+| 14 | Pico header pins | 2x 20-pin, only if the Pico has none | 2 | ₹65  (CHARGES ADDED) | [Supplier](https://www.electropi.in/20x2-male-berg-strip-straight-header) |
+| 15 | M3 screws | 6 mounting holes; length from final CAD | 6 | ₹20 APPROX | [Supplier](https://onlyscrews.in/products/m3-x-12mm-phillips-countersunk-csk-mild-steel-black-oxide-screw-dia-3mm-length-12mm?currency=INR&country=IN&variant=67547588133177&stkn=6e84ebfba1b8&utm_adgroup=&utm_assetgroup=6756574039&utm_term=&utm_matchtype=&utm_network=x) |
+| 16 | Custom PCB | Two-layer FR-4, Rookie V1 Alice | 1 per keyboard | ₹4168 ($45) | [Get quote](https://cart.jlcpcb.com/quote?stencilLayer=2&stencilWidth=100&stencilLength=100&stencilCounts=5&plateType=1&spm=Jlcpcb.Homepage.1010) |
+| 17 | Custom keyboard case | Rookie V1 | 0 | ₹0 | PRINTED AT HOME |
 | 18 | MX-compatible keycap set |  fit the exact Alice layout | 1 compatible set | ₹2,750 | [Supplier](https://neomacro.in/products/soulcat-dragon-pattern-keycaps-pre-order) |
 | 19 | USB cable | Type-C | 1 | ₹150 | [Supplier](https://www.amazon.in/dp/B09KH58JZR/ref=sspa_dk_detail_0?aref=5t1nLzLZEZ&sp_csd=d2lkZ2V0TmFtZT1zcF9kZXRhaWw) |
 
