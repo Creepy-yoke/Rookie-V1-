@@ -98,10 +98,10 @@ Source: [BOM V1.csv](https://github.com/Creepy-yoke/Rookie-V1-/blob/main/BOM%20V
 | S.no | Product Name | Specification / Footprint | Quantity | Estimated Cost (INR) | Link |
 |---:|---|---|---:|---:|---|
 | 1  | Raspberry Pi Pico (USB-C) | RP2040 development board | 1 | ₹383.50 | [Supplier](https://www.thingbits.in/products/raspberry-pi-pico) |
-| 2  | Gateron G Pro 3.0 Brown switches | MX-compatible, 5-pin | 70 bought, 66 used | ₹5,250 for 100pcs  | [Supplier](https://www.amazon.in/Pre-lubed-Switches-Mechanical-Keyboard-Pcs-5pin/dp/B0CKTH36NB) |
-| 3  | Gateron hot-swap sockets | CPG151101S11 / KS-2P02B01-01-a1; verify footprint | 66 | ₹2,260  | [Supplier](https://www.amazon.in/FABLOFT-Connector-Computers-Tablets-Networking/dp/B0GGZWXYKK) |
+| 2  | Gateron G Pro 3.0 Brown switches | MX-compatible, 5-pin | 100 bought, 66 used | ₹5,250 for 100pcs  | [Supplier](https://www.amazon.in/Pre-lubed-Switches-Mechanical-Keyboard-Pcs-5pin/dp/B0CKTH36NB) |
+| 3  | Gateron hot-swap sockets | CPG151101S11 / KS-2P02B01-01-a1; verify footprint | 106 bought, 66 used | ₹2,260  | [Supplier](https://www.amazon.in/FABLOFT-Connector-Computers-Tablets-Networking/dp/B0GGZWXYKK) |
 | 4  | Matrix diodes | 1N4148W-7-F, SOD-123 | 70 bought, 66 used | ₹86.45 | [Supplier](https://www.ktron.in/product/1n4148w-7-f-fast-switching-diode/) |
-| 5  | SK6812 MINI-E | Addressable RGB LEDs | 70 bought, 66 used | ₹2,021 for 100pcs | [Supplier](https://www.etsy.com/in-en/listing/1564895619/sk6812-mini-e-rgb-led-100pcs-for) |
+| 5  | SK6812 MINI-E | Addressable RGB LEDs | 100 bought, 66 used | ₹2,021 for 100pcs | [Supplier](https://www.etsy.com/in-en/listing/1564895619/sk6812-mini-e-rgb-led-100pcs-for) |
 | 6  | OLED display | SSD1306, 0.91-inch, 128x32, I2C | 1 | ₹230 | [Supplier](https://www.flyrobo.in/0.91-inch-128-32-oled-display-module-with-i2c-iic-serial-interface?tracking=ads&tracking=4a9a9a) |
 | 7  | Analog joystick module | X/Y axes with push button | 1 | ₹200 (GST & DELIVERY CHARGES ADDED) | [Supplier](https://www.amazon.in/Prakti-Joystick-Module-Breakout-Sensor/dp/B0BTXGX8R9) |
 | 8  | Ceramic capacitor | 100 nF, 0603 | 9 | ₹135 (DELIVERY CHARGES ADDED) | [Supplier](https://quartzcomponents.com/products/kemet-100nf-50v-0603-smd-pack-x7r-multilayer-ceramic-capacitor-10-tolerence-pack-of-20?variant=45972486193386&country=IN&currency=INR&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AYCX9vIfgTcyrd-II9CyMfqFzd5nxMP6D4AUoj5F9ZjjECFunwRQQPfssjM)|
@@ -112,7 +112,7 @@ Source: [BOM V1.csv](https://github.com/Creepy-yoke/Rookie-V1-/blob/main/BOM%20V
 | 13 |Pin header | 1x05, 2.54 mm (joystick) | 1 | ₹45 (DELIVERY CHARGES ADDED) | [Supplier](https://robu.in/product/a2541wr-5p-9t-cjt-1x5-pin-2-54mm-90-single-row-pin-header-rohs/) |
 | 14 | Pico header pins | 2x 20-pin, only if the Pico has none | 2 | ₹65  (CHARGES ADDED) | [Supplier](https://www.electropi.in/20x2-male-berg-strip-straight-header) |
 | 15 | M3 screws | 6 mounting holes; length from final CAD | 6 | ₹20 APPROX | [Supplier](https://onlyscrews.in/products/m3-x-12mm-phillips-countersunk-csk-mild-steel-black-oxide-screw-dia-3mm-length-12mm?currency=INR&country=IN&variant=67547588133177&stkn=6e84ebfba1b8&utm_adgroup=&utm_assetgroup=6756574039&utm_term=&utm_matchtype=&utm_network=x) |
-| 16 | Custom PCB | Two-layer FR-4, Rookie V1 Alice | 1 per keyboard | ₹4168 ($45) | [Get quote](https://cart.jlcpcb.com/quote?stencilLayer=2&stencilWidth=100&stencilLength=100&stencilCounts=5&plateType=1&spm=Jlcpcb.Homepage.1010) |
+| 16 | Custom PCB | Two-layer FR-4, Rookie V1 Alice | 1 per keyboard | ₹3983 ($43) | [Get quote](https://cart.jlcpcb.com/quote?stencilLayer=2&stencilWidth=100&stencilLength=100&stencilCounts=5&plateType=1&spm=Jlcpcb.Homepage.1010) |
 | 17 | Custom keyboard case | Rookie V1 | 0 | ₹0 | PRINTED AT HOME |
 | 18 | MX-compatible keycap set |  fit the exact Alice layout | 1 compatible set | ₹2,750 | [Supplier](https://neomacro.in/products/soulcat-dragon-pattern-keycaps-pre-order) |
 | 19 | USB cable | Type-C | 1 | ₹150 | [Supplier](https://www.amazon.in/dp/B09KH58JZR/ref=sspa_dk_detail_0?aref=5t1nLzLZEZ&sp_csd=d2lkZ2V0TmFtZT1zcF9kZXRhaWw) |
