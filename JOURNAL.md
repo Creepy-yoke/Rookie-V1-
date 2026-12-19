@@ -404,7 +404,7 @@ So I am here to give you the wonderful news that I have competed our firmware fo
 
 # Day 21: CALCULATION
 
-_Time spent: 1h 18m_
+**Time spent: 1h 18m**
 
 **Date:** 10/31/2026
 
@@ -448,7 +448,7 @@ Ok, the only thing is paste the links and fill out prices of the product this wi
 
 # Day 22: CALCULATION of BOM UPDATED
 
-_Time spent: 1h 30m_
+**Time spent: 1h 30m**
 
 **Date:** 11/18/2026
 
