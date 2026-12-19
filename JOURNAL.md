@@ -1,4 +1,4 @@
-# Rookie V1 — Keyboard Build Journal
+**Rookie V1 — Keyboard Build Journal**
 
 This journal documents the design and development of my custom 65% Alice-layout mechanical keyboard, from the initial layout and KiCad schematic through PCB design, case modelling, firmware planning, and the bill of materials.
 
@@ -6,7 +6,7 @@ This journal documents the design and development of my custom 65% Alice-layout 
 
 # Day 1: Figuring out hardware and layout
 
-_Time spent: 2 h_
+_Time spent: 2 hours_
 
 **Date:** 07/30/2026
 
@@ -21,7 +21,7 @@ HERE'S THE KEYBORAD [RAW DATA](https://github.com/Creepy-yoke/Rookie-V1-/blob/ma
 
 # Day 2: MAKING my SCHEMATIC
 
-_Time spent: 4 h_
+_Time spent: 4 hours_
 
 **Date:** 07/31/2026
 
@@ -36,7 +36,7 @@ Today I started making my first keyboard schematic in KiCad. First, I added all 
 
 # Day 3: Adding the Other Components in Schematic
 
-_Time spent: 3 h_
+_Time spent: 3 hours_
 
 **Date:** 08/01/2026
 
@@ -58,7 +58,7 @@ I have finished my RGB light matrix thingyy , and I was having some  ERRORS whil
 
 # Day 4: Wiring UP Everything to each other
 
-_Time spent: 4 h_
+_Time spent: 4 hours_
 
 **Date:** 08/02/2026
 
@@ -73,13 +73,13 @@ OKAY! the only things I need to do is assign footprints and solve some ERC ERROR
 
 <img width="675" height="437" alt="image" src="https://github.com/user-attachments/assets/939c21b6-cff7-426c-b35e-6d89d0860a57" />
 
-### UPDATE: I have removed the Rotary Encoder due to less GPIO pins
+**UPDATE: I have removed the Rotary Encoder due to less GPIO pins**
 
 ---
 
 # Day 5: Assigning Footprints
 
-_Time spent: 3 h_
+_Time spent: 3 hours_
 
 **Date:** 08/04/2026
 
@@ -96,13 +96,13 @@ The schematic is mostly finished, I started assigning footprints to the componen
 
 # Day 6: FINAL LOOK OF SCHEMATIC
 
-_Time spent: 2 h_
+_Time spent: 2 hours_
 
 **Date:** 08/05/2026
 
 8/05/2026 
 
-### Okay it's me after many  hours later :- 
+**Okay it's me after many  hours later :- **
 Wasup people !  I am  glad to announce that I have FINISHED my PCB SCHEMATIC after working Continuously on it  , LETS GO! 
 After spending a lot of time checking connections and making sure every component was placed correctly ,  I made tremendous progress with the Schematic and was able to complete it , everything went extremely well this session. 
 I implemented resistors and capacitors wherever I needed them I was able to complete the entire schematic. I also assigned footprints to all the components. Along the way I learned a lot about how different parts connect together and fixed several small mistakes that were causing errors.
@@ -112,19 +112,19 @@ HERE ARE SOME PIC OF FINAL LOOK :-
 
 Seeing the schematic finally come together feels really satisfying and everything went extremely well this session. 
 
-#### NOW  IT'S READY FOR THE PCB LAYOUT , (BUT FIRS I NEED SOME REST, MY BACK IS PAINING)
+**NOW  IT'S READY FOR THE PCB LAYOUT , (BUT FIRS I NEED SOME REST, MY BACK IS PAINING)**
 
 ---
 
 # Day 7: MAKING my PCB
 
-_Time spent: 3 h_
+_Time spent: 3 hours_
 
 **Date:** 08/06/2026
 
 8/06/2026 
 
-###  Arranging the PCB
+**Arranging the PCB**
 After assigning the footprints, I moved everything from the schematic into the PCB Editor. At first there were components everywhere with ratsnest lines connecting each other it was very confusing at first when I started arranging the components neatly on the PCB manually according to my Alice layout. So, first I placed the switches according to my Alice layout  because they were the most important parts. After that I arranged the OLED, Joystick, Micro controller ( Raspberry Pi Pico ) and the smaller components around them (stabilizer, mounting holes).
 
 <img width="1073" height="465" alt="image" src="https://github.com/user-attachments/assets/7b749477-4d4e-48d5-9fdc-d83849447b36" />
@@ -133,7 +133,7 @@ After assigning the footprints, I moved everything from the schematic into the P
 
 # Day 8: Routing the PCB
 
-_Time spent: 4 h_
+_Time spent: 4 hours_
 
 **Date:** 08/07/2026
 
@@ -142,7 +142,7 @@ _Time spent: 4 h_
 After arranging all the components on the PCB, I started working on routing the traces.
 The ratsnest lines showed me which components still needed to be electrically connected. My goal was to route these connections while keeping the PCB neat and avoiding unnecessary overlaps.
 
-### Routing Keyboard Matrix
+**Routing Keyboard Matrix**
 So I first focused on the keyboard matrix connections, routing the traces between the switches and diodes. Since there were many connections it took me some time to get there.
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8cb38780-9edd-4067-a04d-c9b416727884" />
@@ -155,7 +155,7 @@ OLED and Joystick were easy but the       RGB Leds took me a lot of time to comp
 
 # Day 9: RGB LED Routing
 
-_Time spent: 3 h_
+_Time spent: 3 hours_
 
 **Date:** 08/08/2026
 
@@ -164,7 +164,7 @@ _Time spent: 3 h_
 The RGB LEDs required additional routing because each LED needed connections for power, ground, data input, and data output.
 I connected the LEDs in sequence so that the RGB data signal could travel from one LED to the next.
 
-### Power and Ground :-
+**Power and Ground :-**
 I paid extra attention to the power connections because the RGB LEDs can draw significantly more current than the other components.
 
 I also had to think about the different power connections, especially the 5V, 3.3V, and l also kept the size of the power line (5v,3v3) a bit thicker 0.3 or 0.4 cause it prevents the melting of the copper.
@@ -179,7 +179,7 @@ And for the GND (Ground Plate) l did not connect it manually thanks to an friend
 
 # Day 10: Routing All Connections To Pico PI + DRC ERRORS
 
-_Time spent: 4 h_
+_Time spent: 4 hours_
 
 **Date:** 08/10/2026
 
@@ -195,7 +195,7 @@ Well this was preety easy , l just need to route the  connections of Keyboard Ma
 This made routing much easier,and thees are the layers l used  
 Keyboard Matrix , Rgb , Joystick  , Display -} u can check out my file [HERE](https://github.com/Creepy-yoke/Rookie-V1-/blob/main/Rookie%20V1%20(PCB)/Rookie%20V1.kicad_pcb) downloadit and clear ur doubts.
 
-##### DRC Errors for PCB :-
+**DRC Errors for PCB :-**
 
 After completing most of the routing, I ran the Design Rules Checker (DRC) in KiCad to look for problems such as:
 Unconnected connections
@@ -206,13 +206,13 @@ I then went back and fixed the errors that appeared It was no sweat just some te
 At this point, the PCB was starting to look GREAT 👍🏻 
 
 <img width="662" height="524" alt="image" src="https://github.com/user-attachments/assets/9213d0af-47b2-4bdf-aa21-928f8f199b56" />
-##### Next step: To add its shape
+**Next step: To add its shape**
 
 ---
 
 # Day 11: SHAPE OF THE PCB
 
-_Time spent: 2 h_
+_Time spent: 2 hours_
 
 **Date:** 08/11/2026
 
@@ -229,7 +229,7 @@ I added there 3d models from GrabCAD so l can get a preety good look how my Keyb
 
 # Day 12: Last look of the PCB
 
-_Time spent: 2 h_
+_Time spent: 2 hours_
 
 **Date:** 08/12/2026
 
@@ -238,7 +238,7 @@ _Time spent: 2 h_
 <img width="1050" height="480" alt="image" src="https://github.com/user-attachments/assets/faf2e541-6268-4f27-9ddd-df7d07e9a735" />
 <img width="1050" height="570" alt="image" src="https://github.com/user-attachments/assets/c14ee4bf-638b-41da-9dce-188eb7ead933" />
 
-### Okay it's me after many  hours later (AGAIN) :- 
+**Okay it's me after many  hours later (AGAIN) :- **
 HOWDY FELAS!, I am here to proudly state that I have have FINISHED my PCB  after working Continuously on it well, HURRAY!
 I am not gonna lie it took a lot lot lot of time bruh (MOST WITH THE GD ERROR) , I was about to quit but I am glad that I Didn't. Overall, everything went extremely well this session, and I’m really happy with how much progress I made. Completing the PCB feels like a big step forward for my keyboard project
 Well , l am relieved and the last step is just to make an CASE for it 
@@ -251,13 +251,13 @@ SO LETS GET GOING ,BYE
 
 # Day 13: THE CASE
 
-_Time spent: 1 h 30 m_
+_Time spent: 1h 30m_
 
 **Date:** 08/13/2026
 
 8/13/2026 
 
-### Choosing the mount
+**Choosing the mount**
 Well I got to pick a MOUNT first cause there's a lot,
 
 <img width="1080" height="896" alt="image" src="https://github.com/user-attachments/assets/38117efe-1d2c-481f-8601-7db5a8cde2fd" />
@@ -277,7 +277,7 @@ I will go with The PLATELESS MOUNT cause I want to see my PCB, I'll add a plate 
 
 # Day 14: DESIGNIG THE CASE
 
-_Time spent: 1 h 17 m_
+_Time spent: 1h 17m_
 
 **Date:** 10/18/2026
 
@@ -293,7 +293,7 @@ So, I designed the body and I cant add my PCB .step file cause its make my the s
 
 # Day 15: FINAL LOOK of the CASE
 
-_Time spent: 1 h 30 m_
+_Time spent: 1h 30m_
 
 **Date:** 10/24/2026
 
@@ -302,7 +302,7 @@ _Time spent: 1 h 30 m_
 I have finished the case and ready to submit i have added the PCB to the case and the screw holes position was not correct (where the screw goes M3). Also the case looks simple i have the plan to stick stickers that I have, you can customize it by yourself if you like . Also the light bar was out of the positoin too so relocated it and i do not need the cutout for type -C OR micro-USB so I have removed it.
 
 [HERE](https://cad.onshape.com/documents/d718c6f2bf8f1306fd075cc1/w/1f65e877d90938ffe0379d49/e/f8198137f6d496df892af1f1?renderMode=0&uiState=6add21e3e21be264acb29ac8) is my Onshape link, you can check it out
-###### *TOTAL HOURS ON CASE* :  4 hr 17 min (Entries 13-15)
+***TOTAL HOURS ON CASE* :  4 hr 17 min (Entries 13-15)**
 
 <img width="1320" height="754" alt="image" src="https://github.com/user-attachments/assets/98f4cb56-550c-4ac0-98d6-55091da3737f" />
 
@@ -349,7 +349,7 @@ SO, that was the step I need to take before writing or pasting the firmware code
 
 # Day 18: Writing the FIRMWARE (CODE)
 
-_Time spent: 1 h_
+_Time spent: 1 hours_
 
 **Date:** 10/28/2026
 
@@ -404,7 +404,7 @@ So I am here to give you the wonderful news that I have competed our firmware fo
 
 # Day 21: CALCULATION
 
-_Time spent: 1 h 18m_
+_Time spent: 1h 18m_
 
 **Date:** 10/31/2026
 
@@ -416,7 +416,7 @@ Ok, the only thing is paste the links and fill out prices of the product this wi
 
  <img width="1233" height="671" alt="image" src="https://github.com/user-attachments/assets/4befad0b-5cef-4099-a1f8-91f02f32d168" />
 
-### Bill of Materials
+**Bill of Materials**
 
 | S.no | Product Name | Specification / Footprint | Quantity | Estimated Cost (INR) | Link |
 |---:|---|---|---:|---:|---|
@@ -442,13 +442,13 @@ Ok, the only thing is paste the links and fill out prices of the product this wi
 | 20 | MX-compatible keycap set | Must fit the exact Alice layout | 1 compatible set | TBD | Add supplier link |
 | 21 | USB cable | Type-C | 1 | ₹0 if already owned | n/a |
 
-#### THIS IS THE OLD BOM , THE UPDATED ONE IS ENTRY 22 IS UPDATED ####
+**THIS IS THE OLD BOM , THE UPDATED ONE IS ENTRY 22 IS UPDATED ####**
 
 ---
 
 # Day 22: CALCULATION of BOM UPDATED
 
-_Time spent: 1h 30 m_
+_Time spent: 1h 30m_
 
 **Date:** 11/18/2026
 
@@ -482,66 +482,7 @@ Ok, just finished calculating how much this would cost, with the BOM and everyth
 | 17 | Custom keyboard case | Rookie V1 | 0 | ₹0 | PRINTED AT HOME |
 | 18 | MX-compatible keycap set |  fit the exact Alice layout | 1 compatible set | ₹0 | 3D printed |
 
-### Partial Cost Summary
+**Partial Cost Summary**
 The priced items total about ₹13085. This excludes the custom PCB (quote pending), GST on the joystick, and delivery charges on several small parts. I'm working on reducing this to fit the grant, mainly by sourcing the switches and LEDs in the exact quantities I need.
 
 [HERE](https://github.com/Creepy-yoke/Rookie-V1-/blob/main/BOM%20V1.csv) is my KIcad bom check it out it list out the parts added to make the PCB.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
